@@ -8,14 +8,14 @@
 
 The **Piloterr Morele Scraper API** lets you extract public data from Morele as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Morele Product API** — Read one morele.net product page.
+- **Morele Product API** — Morele product API: read one morele.net product by URL or numeric id, with the price in PLN, EAN, specifications and availability.
 - **Morele Search API** — Search morele.net by keyword or search URL.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Morele Product API](#morele-product-api) | `/v2/morele/product` | 100 | Read one morele.net product page. Flat JSON with PLN price, EAN, specs, and availability. |
+| [Morele Product API](#morele-product-api) | `/v2/morele/product` | 100 | Morele product API |
 | [Morele Search API](#morele-search-api) | `/v2/morele/search` | 100 | Search morele.net by keyword or search URL. Returns product cards with PLN prices and pagination. |
 
 ## Table of contents
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Morele Product API
 
-Read one morele.net product page. Flat JSON with PLN price, EAN, specs, and availability.
+Morele product API: read one morele.net product by URL or numeric id, with the price in PLN, EAN, specifications and availability.
 
 `GET | POST https://api.piloterr.com/v2/morele/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
